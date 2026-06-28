@@ -1,8 +1,13 @@
 # CompliMY
 
-CompliMY is an AI compliance workspace built for **NexHack 2026**. It helps Malaysian fund management teams turn regulatory updates, internal policy changes, KYC screening, Slack coordination, and audit evidence into one reviewable workflow.
+CompliMY is an AI compliance workspace built for **NexHack 2026**. It helps Malaysian fund management teams turn regulatory updates, internal policy changes, KYC screening, Slack coordination, and audit trails into a unified compliance command center.
 
 The product is designed for a Malaysian Capital Markets Services Licence fund management context, with demo coverage across SC Malaysia, Bank Negara Malaysia, PDPA, SSM, and Labuan FSA style updates.
+
+## Quick Links
+
+- **[Pitch Deck](https://docs.google.com/presentation/d/1x_Uz-PDCudM9QF0QvsOhwML7RfefhuAV/edit?usp=drivesdk&ouid=103822909212403502781&rtpof=true&sd=true)** – NexHack 2026 presentation
+- **[Video Demo](https://youtu.be/LyYkQE-Kxgk)** – Full walkthrough of CompliMY in action
 
 ## What It Demonstrates
 
